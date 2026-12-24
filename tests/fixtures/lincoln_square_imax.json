@@ -1,0 +1,4567 @@
+{
+  "showtime_id": "148747163",
+  "theatre_slug": "amc-lincoln-square-13",
+  "theatre_name": "AMC Lincoln Square 13",
+  "auditorium": null,
+  "attributes": [
+    "imaxwithlaseratamc",
+    "imax",
+    "amcclubrockers",
+    "amcartisanfilms",
+    "reservedseating",
+    "closedcaption",
+    "descriptivevideo",
+    "IMAX with Laser at AMC",
+    "IMAX at AMC",
+    "AMC Club Rockers",
+    "AMC Artisan Films",
+    "Reserved Seating",
+    "Closed Caption",
+    "Audio Description"
+  ],
+  "seatingLayout": {
+    "rows": 12,
+    "columns": 42,
+    "seats": [
+      {
+        "available": false,
+        "column": 1,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 1,
+        "name": "A33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 1,
+        "name": "A32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 1,
+        "name": "A31",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 1,
+        "name": "A30",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 1,
+        "name": "A29",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 1,
+        "name": "A28",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 1,
+        "name": "A27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 1,
+        "name": "A26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 1,
+        "name": "A25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 1,
+        "name": "A24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 1,
+        "name": "A23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 17,
+        "row": 1,
+        "name": "A22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 18,
+        "row": 1,
+        "name": "A21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 19,
+        "row": 1,
+        "name": "A20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 20,
+        "row": 1,
+        "name": "A19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 21,
+        "row": 1,
+        "name": "A18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 22,
+        "row": 1,
+        "name": "A17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 23,
+        "row": 1,
+        "name": "A16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 24,
+        "row": 1,
+        "name": "A15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 25,
+        "row": 1,
+        "name": "A14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 26,
+        "row": 1,
+        "name": "A13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 27,
+        "row": 1,
+        "name": "A12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 28,
+        "row": 1,
+        "name": "A11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 29,
+        "row": 1,
+        "name": "A10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 30,
+        "row": 1,
+        "name": "A9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 31,
+        "row": 1,
+        "name": "A8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 32,
+        "row": 1,
+        "name": "A7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 33,
+        "row": 1,
+        "name": "A6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 34,
+        "row": 1,
+        "name": "A5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 35,
+        "row": 1,
+        "name": "A4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 36,
+        "row": 1,
+        "name": "A3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 37,
+        "row": 1,
+        "name": "A2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 38,
+        "row": 1,
+        "name": "A1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 2,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 2,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 2,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 2,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 2,
+        "name": "B35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 2,
+        "name": "B34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 2,
+        "name": "B33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 2,
+        "name": "B32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 2,
+        "name": "B31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 2,
+        "name": "B30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 2,
+        "name": "B29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 2,
+        "name": "B28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 2,
+        "name": "B27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 2,
+        "name": "B26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 2,
+        "name": "B25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 2,
+        "name": "B24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 17,
+        "row": 2,
+        "name": "B23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 18,
+        "row": 2,
+        "name": "B22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 19,
+        "row": 2,
+        "name": "B21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 20,
+        "row": 2,
+        "name": "B20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 21,
+        "row": 2,
+        "name": "B19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 22,
+        "row": 2,
+        "name": "B18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 2,
+        "name": "B17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 2,
+        "name": "B16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 25,
+        "row": 2,
+        "name": "B15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 26,
+        "row": 2,
+        "name": "B14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 27,
+        "row": 2,
+        "name": "B13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 28,
+        "row": 2,
+        "name": "B12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 29,
+        "row": 2,
+        "name": "B11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 30,
+        "row": 2,
+        "name": "B10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 31,
+        "row": 2,
+        "name": "B9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 32,
+        "row": 2,
+        "name": "B8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 33,
+        "row": 2,
+        "name": "B7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 34,
+        "row": 2,
+        "name": "B6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 35,
+        "row": 2,
+        "name": "B5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 36,
+        "row": 2,
+        "name": "B4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 37,
+        "row": 2,
+        "name": "B3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 38,
+        "row": 2,
+        "name": "B2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 39,
+        "row": 2,
+        "name": "B1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 2,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 2,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 2,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 3,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 3,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 3,
+        "name": "C38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 3,
+        "name": "C37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 3,
+        "name": "C36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 3,
+        "name": "C35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 3,
+        "name": "C34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 3,
+        "name": "C33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 3,
+        "name": "C32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 3,
+        "name": "C31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 3,
+        "name": "C30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 3,
+        "name": "C29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 3,
+        "name": "C28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 3,
+        "name": "C27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 3,
+        "name": "C26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 3,
+        "name": "C25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 3,
+        "name": "C24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 3,
+        "name": "C23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 3,
+        "name": "C22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 3,
+        "name": "C21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 3,
+        "name": "C20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 3,
+        "name": "C19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 23,
+        "row": 3,
+        "name": "C18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 3,
+        "name": "C17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 25,
+        "row": 3,
+        "name": "C16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 3,
+        "name": "C15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 27,
+        "row": 3,
+        "name": "C14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 28,
+        "row": 3,
+        "name": "C13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 29,
+        "row": 3,
+        "name": "C12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 30,
+        "row": 3,
+        "name": "C11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 31,
+        "row": 3,
+        "name": "C10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 32,
+        "row": 3,
+        "name": "C9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 33,
+        "row": 3,
+        "name": "C8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 34,
+        "row": 3,
+        "name": "C7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 35,
+        "row": 3,
+        "name": "C6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 36,
+        "row": 3,
+        "name": "C5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 37,
+        "row": 3,
+        "name": "C4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 38,
+        "row": 3,
+        "name": "C3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 39,
+        "row": 3,
+        "name": "C2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 40,
+        "row": 3,
+        "name": "C1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 3,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 3,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 4,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 4,
+        "name": "D41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 4,
+        "name": "D40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 4,
+        "name": "D39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 4,
+        "name": "D38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 4,
+        "name": "D37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 4,
+        "name": "D36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 4,
+        "name": "D35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 4,
+        "name": "D34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 4,
+        "name": "D33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 4,
+        "name": "D32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 4,
+        "name": "D31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 4,
+        "name": "D30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 4,
+        "name": "D29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 4,
+        "name": "D28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 4,
+        "name": "D27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 4,
+        "name": "D26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 4,
+        "name": "D25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 4,
+        "name": "D24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 4,
+        "name": "D23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 4,
+        "name": "D22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 4,
+        "name": "D21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 4,
+        "name": "D20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 4,
+        "name": "D19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 4,
+        "name": "D18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 4,
+        "name": "D17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 4,
+        "name": "D16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 4,
+        "name": "D15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 4,
+        "name": "D14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 4,
+        "name": "D13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 4,
+        "name": "D12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 4,
+        "name": "D11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 4,
+        "name": "D10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 4,
+        "name": "D9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 35,
+        "row": 4,
+        "name": "D8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 36,
+        "row": 4,
+        "name": "D7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 37,
+        "row": 4,
+        "name": "D6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 38,
+        "row": 4,
+        "name": "D5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 39,
+        "row": 4,
+        "name": "D4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 40,
+        "row": 4,
+        "name": "D3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 41,
+        "row": 4,
+        "name": "D2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 42,
+        "row": 4,
+        "name": "D1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 5,
+        "name": "E42",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 5,
+        "name": "E41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 5,
+        "name": "E40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 5,
+        "name": "E39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 5,
+        "name": "E38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 5,
+        "name": "E37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 5,
+        "name": "E36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 5,
+        "name": "E35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 5,
+        "name": "E34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 5,
+        "name": "E33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 5,
+        "name": "E32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 5,
+        "name": "E31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 5,
+        "name": "E30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 5,
+        "name": "E29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 5,
+        "name": "E28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 5,
+        "name": "E27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 5,
+        "name": "E26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 5,
+        "name": "E25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 5,
+        "name": "E24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 5,
+        "name": "E23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 5,
+        "name": "E22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 5,
+        "name": "E21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 5,
+        "name": "E20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 5,
+        "name": "E19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 5,
+        "name": "E18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 5,
+        "name": "E17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 5,
+        "name": "E16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 5,
+        "name": "E15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 5,
+        "name": "E14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 5,
+        "name": "E13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 5,
+        "name": "E12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 5,
+        "name": "E11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 5,
+        "name": "E10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 5,
+        "name": "E9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 5,
+        "name": "E8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 5,
+        "name": "E7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 5,
+        "name": "E6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 5,
+        "name": "E5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 39,
+        "row": 5,
+        "name": "E4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 40,
+        "row": 5,
+        "name": "E3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 41,
+        "row": 5,
+        "name": "E2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 42,
+        "row": 5,
+        "name": "E1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 6,
+        "name": "F42",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 6,
+        "name": "F41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 6,
+        "name": "F40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 6,
+        "name": "F39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 6,
+        "name": "F38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 6,
+        "name": "F37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 6,
+        "name": "F36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 6,
+        "name": "F35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 6,
+        "name": "F34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 6,
+        "name": "F33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 6,
+        "name": "F32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 6,
+        "name": "F31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 6,
+        "name": "F30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 6,
+        "name": "F29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 6,
+        "name": "F28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 6,
+        "name": "F27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 6,
+        "name": "F26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 6,
+        "name": "F25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 6,
+        "name": "F24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 6,
+        "name": "F23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 6,
+        "name": "F22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 6,
+        "name": "F21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 6,
+        "name": "F20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 6,
+        "name": "F19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 6,
+        "name": "F18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 6,
+        "name": "F17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 6,
+        "name": "F16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 6,
+        "name": "F15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 6,
+        "name": "F14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 6,
+        "name": "F13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 6,
+        "name": "F12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 6,
+        "name": "F11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 6,
+        "name": "F10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 6,
+        "name": "F9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 6,
+        "name": "F8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 6,
+        "name": "F7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 6,
+        "name": "F6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 6,
+        "name": "F5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 6,
+        "name": "F4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 40,
+        "row": 6,
+        "name": "F3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 6,
+        "name": "F2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 42,
+        "row": 6,
+        "name": "F1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 7,
+        "name": "G42",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 7,
+        "name": "G41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 7,
+        "name": "G40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 7,
+        "name": "G39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 7,
+        "name": "G38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 7,
+        "name": "G37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 7,
+        "name": "G36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 7,
+        "name": "G35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 7,
+        "name": "G34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 7,
+        "name": "G33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 7,
+        "name": "G32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 7,
+        "name": "G31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 7,
+        "name": "G30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 7,
+        "name": "G29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 7,
+        "name": "G28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 7,
+        "name": "G27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 7,
+        "name": "G26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 7,
+        "name": "G25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 7,
+        "name": "G24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 7,
+        "name": "G23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 7,
+        "name": "G22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 7,
+        "name": "G21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 7,
+        "name": "G20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 7,
+        "name": "G19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 7,
+        "name": "G18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 7,
+        "name": "G17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 7,
+        "name": "G16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 7,
+        "name": "G15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 7,
+        "name": "G14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 7,
+        "name": "G13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 7,
+        "name": "G12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 7,
+        "name": "G11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 7,
+        "name": "G10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 7,
+        "name": "G9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 7,
+        "name": "G8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 7,
+        "name": "G7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 7,
+        "name": "G6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 7,
+        "name": "G5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 7,
+        "name": "G4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 7,
+        "name": "G3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 7,
+        "name": "G2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 7,
+        "name": "G1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 8,
+        "name": "H42",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 8,
+        "name": "H41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 8,
+        "name": "H40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 8,
+        "name": "H39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 8,
+        "name": "H38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 8,
+        "name": "H37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 8,
+        "name": "H36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 8,
+        "name": "H35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 8,
+        "name": "H34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 8,
+        "name": "H33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 8,
+        "name": "H32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 8,
+        "name": "H31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 8,
+        "name": "H30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 8,
+        "name": "H29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 8,
+        "name": "H28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 8,
+        "name": "H27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 8,
+        "name": "H26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 8,
+        "name": "H25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 8,
+        "name": "H24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 8,
+        "name": "H23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 8,
+        "name": "H22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 8,
+        "name": "H21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 8,
+        "name": "H20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 8,
+        "name": "H19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 8,
+        "name": "H18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 8,
+        "name": "H17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 8,
+        "name": "H16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 8,
+        "name": "H15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 8,
+        "name": "H14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 8,
+        "name": "H13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 8,
+        "name": "H12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 8,
+        "name": "H11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 8,
+        "name": "H10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 8,
+        "name": "H9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 8,
+        "name": "H8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 8,
+        "name": "H7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 8,
+        "name": "H6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 8,
+        "name": "H5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 8,
+        "name": "H4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 8,
+        "name": "H3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 8,
+        "name": "H2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 8,
+        "name": "H1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 9,
+        "name": "J42",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 9,
+        "name": "J41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 9,
+        "name": "J40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 9,
+        "name": "J39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 9,
+        "name": "J38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 9,
+        "name": "J37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 9,
+        "name": "J36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 9,
+        "name": "J35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 9,
+        "name": "J34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 9,
+        "name": "J33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 9,
+        "name": "J32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 9,
+        "name": "J31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 9,
+        "name": "J30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 9,
+        "name": "J29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 9,
+        "name": "J28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 9,
+        "name": "J27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 9,
+        "name": "J26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 9,
+        "name": "J25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 9,
+        "name": "J24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 9,
+        "name": "J23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 9,
+        "name": "J22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 9,
+        "name": "J21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 9,
+        "name": "J20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 9,
+        "name": "J19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 9,
+        "name": "J18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 9,
+        "name": "J17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 9,
+        "name": "J16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 9,
+        "name": "J15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 9,
+        "name": "J14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 9,
+        "name": "J13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 9,
+        "name": "J12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 9,
+        "name": "J11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 9,
+        "name": "J10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 9,
+        "name": "J9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 9,
+        "name": "J8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 9,
+        "name": "J7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 9,
+        "name": "J6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 9,
+        "name": "J5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 9,
+        "name": "J4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 9,
+        "name": "J3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 9,
+        "name": "J2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 9,
+        "name": "J1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 10,
+        "name": "K42",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 10,
+        "name": "K41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 10,
+        "name": "K40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 10,
+        "name": "K39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 10,
+        "name": "K38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 10,
+        "name": "K37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 10,
+        "name": "K36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 10,
+        "name": "K35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 10,
+        "name": "K34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 10,
+        "name": "K33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 10,
+        "name": "K32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 10,
+        "name": "K31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 10,
+        "name": "K30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 10,
+        "name": "K29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 10,
+        "name": "K28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 10,
+        "name": "K27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 10,
+        "name": "K26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 10,
+        "name": "K25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 10,
+        "name": "K24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 10,
+        "name": "K23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 10,
+        "name": "K22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 10,
+        "name": "K21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 10,
+        "name": "K20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 10,
+        "name": "K19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 10,
+        "name": "K18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 10,
+        "name": "K17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 10,
+        "name": "K16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 10,
+        "name": "K15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 10,
+        "name": "K14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 10,
+        "name": "K13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 10,
+        "name": "K12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 10,
+        "name": "K11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 10,
+        "name": "K10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 10,
+        "name": "K9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 10,
+        "name": "K8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 10,
+        "name": "K7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 10,
+        "name": "K6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 10,
+        "name": "K5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 10,
+        "name": "K4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 10,
+        "name": "K3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 10,
+        "name": "K2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 10,
+        "name": "K1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 11,
+        "name": "L42",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 11,
+        "name": "L41",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 11,
+        "name": "L40",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 11,
+        "name": "L39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 11,
+        "name": "L38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 11,
+        "name": "L37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 11,
+        "name": "L36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 11,
+        "name": "L35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 11,
+        "name": "L34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 11,
+        "name": "L33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 11,
+        "name": "L32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 11,
+        "name": "L31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 11,
+        "name": "L30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 14,
+        "row": 11,
+        "name": "L29",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 11,
+        "name": "L28",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 11,
+        "name": "L27",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 11,
+        "name": "L26",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 11,
+        "name": "L25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 11,
+        "name": "L24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 11,
+        "name": "L23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 21,
+        "row": 11,
+        "name": "L22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 22,
+        "row": 11,
+        "name": "L21",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 11,
+        "name": "L20",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 11,
+        "name": "L19",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 11,
+        "name": "L18",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 11,
+        "name": "L17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 11,
+        "name": "L16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 11,
+        "name": "L15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 29,
+        "row": 11,
+        "name": "L14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 30,
+        "row": 11,
+        "name": "L13",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 11,
+        "name": "L12",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 11,
+        "name": "L11",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 11,
+        "name": "L10",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 11,
+        "name": "L9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 11,
+        "name": "L8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 11,
+        "name": "L7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 11,
+        "name": "L6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 11,
+        "name": "L5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 11,
+        "name": "L4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 11,
+        "name": "L3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 11,
+        "name": "L2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 11,
+        "name": "L1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 1,
+        "row": 12,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 12,
+        "name": "M39",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 3,
+        "row": 12,
+        "name": "M38",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 4,
+        "row": 12,
+        "name": "M37",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 5,
+        "row": 12,
+        "name": "M36",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 6,
+        "row": 12,
+        "name": "M35",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 12,
+        "name": "M34",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 12,
+        "name": "M33",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 12,
+        "name": "M32",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 12,
+        "name": "M31",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 12,
+        "name": "M30",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 12,
+        "name": "M29",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 12,
+        "name": "M28",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 12,
+        "name": "M27",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 12,
+        "name": "M26",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 16,
+        "row": 12,
+        "name": "M25",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 12,
+        "name": "M24",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 12,
+        "name": "M23",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 19,
+        "row": 12,
+        "name": "M22",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 20,
+        "row": 12,
+        "name": "M21",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 21,
+        "row": 12,
+        "name": "M20",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 22,
+        "row": 12,
+        "name": "M19",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 23,
+        "row": 12,
+        "name": "M18",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 24,
+        "row": 12,
+        "name": "M17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 25,
+        "row": 12,
+        "name": "M16",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 26,
+        "row": 12,
+        "name": "M15",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 27,
+        "row": 12,
+        "name": "M14",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 28,
+        "row": 12,
+        "name": "M13",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 29,
+        "row": 12,
+        "name": "M12",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 30,
+        "row": 12,
+        "name": "M11",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 31,
+        "row": 12,
+        "name": "M10",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 32,
+        "row": 12,
+        "name": "M9",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 33,
+        "row": 12,
+        "name": "M8",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 34,
+        "row": 12,
+        "name": "M7",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 35,
+        "row": 12,
+        "name": "M6",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 36,
+        "row": 12,
+        "name": "M5",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 37,
+        "row": 12,
+        "name": "M4",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 38,
+        "row": 12,
+        "name": "M3",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 39,
+        "row": 12,
+        "name": "M2",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 40,
+        "row": 12,
+        "name": "M1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 41,
+        "row": 12,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 42,
+        "row": 12,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      }
+    ],
+    "error": null
+  },
+  "source": "fixture",
+  "captured_at": "2026-12-01T21:21:53.123140Z"
+}

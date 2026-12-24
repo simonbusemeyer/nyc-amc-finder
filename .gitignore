@@ -1,0 +1,26 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Secrets & environment
+.env
+.env.txt
+.env.*
+
+# Runtime data (SQLite caches, browser profile, dead letters)
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# OS & test artifacts
+.DS_Store

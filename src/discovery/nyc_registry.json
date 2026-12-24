@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "region": "NYC",
+  "timezone": "America/New_York",
+  "default_sightline_params": {
+    "r_star": 0.62,
+    "c_star": 0.50,
+    "sigma_r": 0.22,
+    "sigma_c": 0.20,
+    "r_min": 0.25,
+    "lambda_front": 400.0
+  },
+  "format_priority_bonus": {
+    "IMAX_70MM": 100.0,
+    "DOLBY": 90.0,
+    "IMAX_LASER": 85.0,
+    "IMAX": 80.0,
+    "PRIME": 75.0,
+    "XL": 65.0,
+    "SCREENX": 55.0,
+    "LASER": 50.0,
+    "REALD_3D": 45.0,
+    "STANDARD": 40.0
+  },
+  "theaters": [
+    {
+      "slug": "amc-lincoln-square-13",
+      "name": "AMC Lincoln Square 13",
+      "borough": "Manhattan",
+      "address": "1998 Broadway, New York, NY 10023",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-lincoln-square-13/showtimes",
+      "active": true,
+      "formats": ["IMAX_70MM", "IMAX_LASER", "IMAX", "DOLBY", "LASER", "REALD_3D"],
+      "seating": ["RECLINER", "CLUB_ROCKER", "RESERVED"],
+      "amenities": ["OPEN_CAPTION"],
+      "sightline_overrides": {
+        "IMAX_70MM": { "r_star": 0.72, "sigma_r": 0.18, "r_min": 0.32, "lambda_front": 500.0 },
+        "IMAX_LASER": { "r_star": 0.72, "sigma_r": 0.18, "r_min": 0.32, "lambda_front": 500.0 },
+        "IMAX": { "r_star": 0.72, "sigma_r": 0.18, "r_min": 0.32, "lambda_front": 500.0 },
+        "DOLBY": { "r_star": 0.66, "sigma_r": 0.20, "r_min": 0.28, "lambda_front": 450.0 }
+      },
+      "notes": "True 1.43:1 IMAX screen with steep pitch (rows H-L center optimal); Dolby Cinema is split-level with Signature Recliners."
+    },
+    {
+      "slug": "amc-empire-25",
+      "name": "AMC Empire 25",
+      "borough": "Manhattan",
+      "address": "234 West 42nd Street, New York, NY 10036",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-empire-25/showtimes",
+      "active": true,
+      "formats": ["IMAX_LASER", "IMAX", "DOLBY", "PRIME", "XL", "LASER", "REALD_3D"],
+      "seating": ["RECLINER", "CLUB_ROCKER", "RESERVED"],
+      "amenities": ["OPEN_CAPTION"],
+      "sightline_overrides": {
+        "IMAX_LASER": { "r_star": 0.65, "sigma_r": 0.20 },
+        "IMAX": { "r_star": 0.65, "sigma_r": 0.20 },
+        "DOLBY": { "r_star": 0.64, "sigma_r": 0.20 },
+        "PRIME": { "r_star": 0.62, "sigma_r": 0.21 }
+      },
+      "notes": "Recliners available in Dolby Cinema and PRIME auditoriums; standard houses use Club Rockers."
+    },
+    {
+      "slug": "amc-34th-street-14",
+      "name": "AMC 34th Street 14",
+      "borough": "Manhattan",
+      "address": "312 West 34th Street, New York, NY 10001",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-34th-street-14/showtimes",
+      "active": true,
+      "formats": ["IMAX_LASER", "IMAX", "DOLBY", "LASER", "REALD_3D"],
+      "seating": ["RECLINER", "CLUB_ROCKER", "RESERVED"],
+      "amenities": [],
+      "sightline_overrides": {
+        "IMAX_LASER": { "r_star": 0.65, "sigma_r": 0.20 },
+        "IMAX": { "r_star": 0.65, "sigma_r": 0.20 },
+        "DOLBY": { "r_star": 0.63, "sigma_r": 0.21 }
+      },
+      "notes": "Signature Recliners in Dolby and standard Laser houses; Club Rockers in IMAX."
+    },
+    {
+      "slug": "amc-kips-bay-15",
+      "name": "AMC Kips Bay 15",
+      "borough": "Manhattan",
+      "address": "570 Second Avenue, New York, NY 10016",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-kips-bay-15/showtimes",
+      "active": true,
+      "closing_scheduled": "2026-12-31",
+      "formats": ["IMAX_LASER", "IMAX", "REALD_3D"],
+      "seating": ["RECLINER", "CLUB_ROCKER", "RESERVED"],
+      "amenities": ["OPEN_CAPTION"],
+      "sightline_overrides": {
+        "IMAX_LASER": { "r_star": 0.64, "sigma_r": 0.20 },
+        "IMAX": { "r_star": 0.64, "sigma_r": 0.20 }
+      },
+      "notes": "Scheduled to close at the end of 2026; set active=false once showtimes stop publishing."
+    },
+    {
+      "slug": "amc-magic-johnson-harlem-9",
+      "name": "AMC Magic Johnson Harlem 9",
+      "borough": "Manhattan",
+      "address": "2309 Frederick Douglass Blvd., New York, NY 10027",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-magic-johnson-harlem-9/showtimes",
+      "active": true,
+      "formats": ["DOLBY", "XL", "LASER", "REALD_3D"],
+      "seating": ["RECLINER", "RESERVED"],
+      "amenities": [],
+      "sightline_overrides": {
+        "DOLBY": { "r_star": 0.63, "sigma_r": 0.21 }
+      },
+      "notes": "Signature Recliners in Dolby Cinema."
+    },
+    {
+      "slug": "amc-84th-street-6",
+      "name": "AMC 84th Street 6",
+      "borough": "Manhattan",
+      "address": "2310 Broadway, New York, NY 10024",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-84th-street-6/showtimes",
+      "active": true,
+      "formats": ["LASER", "REALD_3D"],
+      "seating": ["RECLINER", "RESERVED"],
+      "amenities": ["OPEN_CAPTION"],
+      "sightline_overrides": {
+        "LASER": { "r_star": 0.60, "sigma_r": 0.23 }
+      },
+      "notes": "All-recliner boutique Upper West Side auditoriums with shallower row counts."
+    },
+    {
+      "slug": "amc-19th-st-east-6",
+      "name": "AMC 19th St. East 6",
+      "borough": "Manhattan",
+      "address": "890 Broadway, New York, NY 10003",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-19th-st-east-6/showtimes",
+      "active": true,
+      "formats": ["LASER", "REALD_3D"],
+      "seating": ["RECLINER", "RESERVED"],
+      "amenities": ["OPEN_CAPTION"],
+      "sightline_overrides": {
+        "LASER": { "r_star": 0.60, "sigma_r": 0.23 }
+      },
+      "notes": "Heated AMC Signature Recliners across auditoriums."
+    },
+    {
+      "slug": "amc-village-7",
+      "name": "AMC Village 7",
+      "borough": "Manhattan",
+      "address": "66 Third Ave, New York, NY 10003",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-village-7/showtimes",
+      "active": true,
+      "formats": ["LASER", "REALD_3D"],
+      "seating": ["RECLINER", "RESERVED"],
+      "amenities": [],
+      "sightline_overrides": {
+        "LASER": { "r_star": 0.60, "sigma_r": 0.23 }
+      },
+      "notes": "Signature Recliners with Laser projection."
+    },
+    {
+      "slug": "amc-orpheum-7",
+      "name": "AMC Orpheum 7",
+      "borough": "Manhattan",
+      "address": "1538 Third Ave, New York, NY 10028",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-orpheum-7/showtimes",
+      "active": true,
+      "formats": ["LASER", "REALD_3D"],
+      "seating": ["CLUB_ROCKER", "RESERVED"],
+      "amenities": [],
+      "sightline_overrides": {
+        "LASER": { "r_star": 0.62, "sigma_r": 0.22 }
+      },
+      "notes": "Club Rockers and standard Reserved Seating; no recliners."
+    },
+    {
+      "slug": "amc-bay-plaza-cinema-13",
+      "name": "AMC Bay Plaza Cinema 13",
+      "borough": "Bronx",
+      "address": "2210 Bartow Avenue, Bronx, NY 10475",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-bay-plaza-cinema-13/showtimes",
+      "active": true,
+      "formats": ["DOLBY", "LASER", "REALD_3D"],
+      "seating": ["RECLINER", "RESERVED"],
+      "amenities": [],
+      "sightline_overrides": {
+        "DOLBY": { "r_star": 0.63, "sigma_r": 0.21 }
+      },
+      "notes": "Signature Recliners in Dolby Cinema and Laser auditoriums."
+    },
+    {
+      "slug": "amc-staten-island-11",
+      "name": "AMC Staten Island 11",
+      "borough": "Staten Island",
+      "address": "2655 Richmond Avenue, Staten Island, NY 10314",
+      "showtimes_url": "https://www.amctheatres.com/movie-theatres/new-york-city/amc-staten-island-11/showtimes",
+      "active": true,
+      "formats": ["IMAX_LASER", "IMAX", "DOLBY", "LASER", "REALD_3D"],
+      "seating": ["RECLINER", "CLUB_ROCKER", "RESERVED"],
+      "amenities": [],
+      "sightline_overrides": {
+        "IMAX_LASER": { "r_star": 0.65, "sigma_r": 0.20 },
+        "IMAX": { "r_star": 0.65, "sigma_r": 0.20 },
+        "DOLBY": { "r_star": 0.63, "sigma_r": 0.21 }
+      },
+      "notes": "Heated AMC Signature Recliners in standard/Dolby houses; Club Rockers in IMAX."
+    }
+  ]
+}

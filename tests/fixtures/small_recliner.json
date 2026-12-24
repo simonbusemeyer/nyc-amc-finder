@@ -1,0 +1,1487 @@
+{
+  "showtime_id": "147786533",
+  "theatre_slug": "amc-84th-street-6",
+  "theatre_name": "AMC 84th Street 6",
+  "auditorium": null,
+  "attributes": [
+    "reald3d",
+    "reclinerseating",
+    "laseratamc",
+    "reservedseating",
+    "closedcaption",
+    "descriptivevideo",
+    "RealD 3D",
+    "AMC Signature Recliners",
+    "Laser at AMC",
+    "Reserved Seating",
+    "Closed Caption",
+    "Audio Description"
+  ],
+  "seatingLayout": {
+    "rows": 9,
+    "columns": 18,
+    "seats": [
+      {
+        "available": false,
+        "column": 1,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 2,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 1,
+        "name": "A14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 1,
+        "name": "A13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 1,
+        "name": "A12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 1,
+        "name": "A11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 1,
+        "name": "A10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 1,
+        "name": "A9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 1,
+        "name": "A8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 1,
+        "name": "A7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 1,
+        "name": "A6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 1,
+        "name": "A5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 1,
+        "name": "A4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 1,
+        "name": "A3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 1,
+        "name": "A2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 1,
+        "name": "A1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 1,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 2,
+        "name": "B18",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 2,
+        "name": "B17",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 2,
+        "name": "B16",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 2,
+        "name": "B15",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 2,
+        "name": "B14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 2,
+        "name": "B13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 2,
+        "name": "B12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 2,
+        "name": "B11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 2,
+        "name": "B10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 2,
+        "name": "B9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 2,
+        "name": "B8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 2,
+        "name": "B7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 2,
+        "name": "B6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 2,
+        "name": "B5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 2,
+        "name": "B4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 2,
+        "name": "B3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 17,
+        "row": 2,
+        "name": "B2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 18,
+        "row": 2,
+        "name": "B1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 3,
+        "name": "C18",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 3,
+        "name": "C17",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 3,
+        "name": "C16",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 3,
+        "name": "C15",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 3,
+        "name": "C14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 3,
+        "name": "C13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 3,
+        "name": "C12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 3,
+        "name": "C11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 3,
+        "name": "C10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 3,
+        "name": "C9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 3,
+        "name": "C8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 3,
+        "name": "C7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 3,
+        "name": "C6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 3,
+        "name": "C5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 3,
+        "name": "C4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 3,
+        "name": "C3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 3,
+        "name": "C2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 3,
+        "name": "C1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 4,
+        "name": "D18",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 4,
+        "name": "D17",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 4,
+        "name": "D16",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 4,
+        "name": "D15",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 4,
+        "name": "D14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 4,
+        "name": "D13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 4,
+        "name": "D12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 8,
+        "row": 4,
+        "name": "D11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 4,
+        "name": "D10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 4,
+        "name": "D9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 4,
+        "name": "D8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 4,
+        "name": "D7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 4,
+        "name": "D6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 4,
+        "name": "D5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 4,
+        "name": "D4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 4,
+        "name": "D3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 4,
+        "name": "D2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 4,
+        "name": "D1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 5,
+        "name": "E18",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 5,
+        "name": "E17",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 5,
+        "name": "E16",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 5,
+        "name": "E15",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 5,
+        "name": "E14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 5,
+        "name": "E13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 7,
+        "row": 5,
+        "name": "E12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 5,
+        "name": "E11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 5,
+        "name": "E10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 5,
+        "name": "E9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 5,
+        "name": "E8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 5,
+        "name": "E7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 5,
+        "name": "E6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 5,
+        "name": "E5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 15,
+        "row": 5,
+        "name": "E4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 5,
+        "name": "E3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 17,
+        "row": 5,
+        "name": "E2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 5,
+        "name": "E1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 6,
+        "name": "F18",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 6,
+        "name": "F17",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 6,
+        "name": "F16",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 6,
+        "name": "F15",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 6,
+        "name": "F14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 6,
+        "name": "F13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 6,
+        "name": "F12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 6,
+        "name": "F11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 9,
+        "row": 6,
+        "name": "F10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 10,
+        "row": 6,
+        "name": "F9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 11,
+        "row": 6,
+        "name": "F8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 12,
+        "row": 6,
+        "name": "F7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 13,
+        "row": 6,
+        "name": "F6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 6,
+        "name": "F5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 6,
+        "name": "F4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 6,
+        "name": "F3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 17,
+        "row": 6,
+        "name": "F2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 18,
+        "row": 6,
+        "name": "F1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 7,
+        "name": "G18",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 7,
+        "name": "G17",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 7,
+        "name": "G16",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 7,
+        "name": "G15",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 7,
+        "name": "G14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 7,
+        "name": "G13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 7,
+        "name": "G12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 7,
+        "name": "G11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 7,
+        "name": "G10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 7,
+        "name": "G9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 7,
+        "name": "G8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 7,
+        "name": "G7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 7,
+        "name": "G6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 7,
+        "name": "G5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 7,
+        "name": "G4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 7,
+        "name": "G3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 17,
+        "row": 7,
+        "name": "G2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 18,
+        "row": 7,
+        "name": "G1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 8,
+        "name": "H18",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 8,
+        "name": "H17",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 8,
+        "name": "H16",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 8,
+        "name": "H15",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 8,
+        "name": "H14",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 8,
+        "name": "H13",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 8,
+        "name": "H12",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 8,
+        "name": "H11",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 8,
+        "name": "H10",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 8,
+        "name": "H9",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 8,
+        "name": "H8",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 8,
+        "name": "H7",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 8,
+        "name": "H6",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 8,
+        "name": "H5",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 8,
+        "name": "H4",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 8,
+        "name": "H3",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 17,
+        "row": 8,
+        "name": "H2",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 18,
+        "row": 8,
+        "name": "H1",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 1,
+        "row": 9,
+        "name": "J17",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 2,
+        "row": 9,
+        "name": "J16",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 3,
+        "row": 9,
+        "name": "J15",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 4,
+        "row": 9,
+        "name": "J14",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 5,
+        "row": 9,
+        "name": "J13",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 6,
+        "row": 9,
+        "name": "J12",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 7,
+        "row": 9,
+        "name": "J11",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 8,
+        "row": 9,
+        "name": "J10",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 9,
+        "row": 9,
+        "name": "J9",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 10,
+        "row": 9,
+        "name": "J8",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 11,
+        "row": 9,
+        "name": "J7",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 12,
+        "row": 9,
+        "name": "J6",
+        "type": "Wheelchair",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 13,
+        "row": 9,
+        "name": "J5",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 14,
+        "row": 9,
+        "name": "J4",
+        "type": "Companion",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 15,
+        "row": 9,
+        "name": "J3",
+        "type": "LoveSeatLeft",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 16,
+        "row": 9,
+        "name": "J2",
+        "type": "LoveSeatRight",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": true,
+        "column": 17,
+        "row": 9,
+        "name": "J1",
+        "type": "CanReserve",
+        "seatTier": "Regular",
+        "shouldDisplay": true
+      },
+      {
+        "available": false,
+        "column": 18,
+        "row": 9,
+        "name": "",
+        "type": "NotASeat",
+        "seatTier": "Regular",
+        "shouldDisplay": false
+      }
+    ],
+    "error": null
+  },
+  "source": "fixture",
+  "captured_at": "2026-12-01T21:21:58.098057Z"
+}
